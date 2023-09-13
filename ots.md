@@ -1,4 +1,4 @@
-FAFO | MONKEY WRENCH STRATEGY 
+FAFO | MONKEY WRENCH STRATEGY | owning the suits (ots)
 
 
 **LINKS**
