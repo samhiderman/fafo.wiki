@@ -16,12 +16,13 @@ BANKING AND TECHNICAL
 - Buying into volume
 
 **STRATEGIES**
-Iceberg Trades in a Timeframe
+- Iceberg Trades in a Timeframe
+- Derivatives - Acquiring Shares through contract exercise
 
 What is an Iceberg Order?
 
 An iceberg order is an order to buy or sell a large quantity of a financial security that, rather than being entered as a single, large order, is broken up into several smaller orders. The term “iceberg” is used to describe this method of buying or selling securities because each small order represents just “the tip of the iceberg” – the total order quantity.
-Derivatives - Acquiring Shares through contract exercise
+
 
 
 
