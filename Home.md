@@ -1,1 +1,5 @@
-Welcome to the fafo wiki!
+**MAJOR PURPOSE**
+
+| GOAL | 
+| --- |
+| $1 BILLION DOLLARS + ACQUIRE THE COMPANY | 
